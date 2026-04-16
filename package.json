@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@clerk/nextjs": "^6.3.4",
+    "@clerk/nextjs": "^6.39.2",
     "@google/generative-ai": "^0.21.0",
     "@langchain/community": "^0.3.15",
     "@langchain/core": "^0.3.18",
